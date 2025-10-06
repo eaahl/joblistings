@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - ADWUMA CONNECT</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 40px 20px;
+        }
+        
+        .signup-box {
+            max-width: 450px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .logo {
+            text-align: center;
+            color: #006B3F;
+            margin-bottom: 30px;
+        }
+        
+        .logo h1 {
+            font-size: 32px;
+            margin-bottom: 5px;
+        }
+        
+        .logo p {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        input, select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        
+        input:focus, select:focus {
+            outline: none;
+            border-color: #006B3F;
+        }
+        
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .checkbox-group input {
+            width: auto;
+            margin-right: 8px;
+        }
+        
+        .checkbox-group label {
+            margin-bottom: 0;
+            font-weight: normal;
+        }
+        
+        .btn-submit {
+            width: 100%;
+            background-color: #006B3F;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        .btn-submit:hover {
+            background-color: #005030;
+        }
+        
+        .login-text {
+            text-align: center;
+            margin-top: 20px;
+            color: #666;
+        }
+        
+        .login-text a {
+            color: #006B3F;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .login-text a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="signup-box">
+        <div class="logo">
+            <h2>ADWUMA CONNECT</h2>
+            <p>Create Your Account</p>
+        </div>
+        
+        <form>
+            <div class="form-group">
+                <label>I am a:</label>
+                <select required>
+                    <option value="">Choose account type</option>
+                    <option value="jobseeker">Job Seeker</option>
+                    <option value="employer">Employer</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="your@email.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="0XX XXX XXXX" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Region</label>
+                <select required>
+                    <option value="">Select region</option>
+                    <option value="greater-accra">Greater Accra</option>
+                    <option value="ashanti">Ashanti</option>
+                    <option value="western">Western</option>
+                    <option value="eastern">Eastern</option>
+                    <option value="central">Central</option>
+                    <option value="northern">Northern</option>
+                    <option value="upper-east">Upper East</option>
+                    <option value="upper-west">Upper West</option>
+                    <option value="volta">Volta</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" placeholder="Create password" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Confirm Password</label>
+                <input type="password" placeholder="Confirm password" required>
+            </div>
+            
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms" required>
+                <label for="terms">I agree to the Terms & Conditions</label>
+            </div>
+            
+            <a href="index.html" class="btn-submit" style="display: block; text-align: center; text-decoration: none;">Sign Up</a>
+
+        </form>
+        
+        <div class="login-text">
+            Already have an account? <a href="login.html">Log In</a>
+        </div>
+    </div>
+</body>
+</html>
